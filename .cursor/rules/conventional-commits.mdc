@@ -1,0 +1,64 @@
+---
+description: Git commit messages must follow Conventional Commits
+alwaysApply: true
+---
+
+# Conventional Commits
+
+All git commit messages in this project MUST follow [Conventional Commits](https://www.conventionalcommits.org/).
+
+## Format
+
+```
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)]
+```
+
+## Types
+
+| Type | Use when |
+|------|----------|
+| `feat` | New feature or user-facing capability |
+| `fix` | Bug fix |
+| `docs` | Documentation only |
+| `style` | Formatting, no logic change |
+| `refactor` | Code change without feat/fix |
+| `perf` | Performance improvement |
+| `test` | Adding or updating tests |
+| `build` | Build system or dependencies |
+| `ci` | CI configuration |
+| `chore` | Maintenance, tooling, gitignore |
+
+## Scopes (this repo)
+
+Use lowercase, short scopes aligned with modules:
+
+- `control` — Bezier, PID (`src/control/`)
+- `data` — capture, augmentation (`src/data/`)
+- `model` — export, validate, train (`src/model/`)
+- `fsm` — state machine, main loop (`src/fsm/`, `src/main.py`)
+- `inference` — detector wrapper (`src/inference/`)
+- `capture` — runtime screen capture (`src/capture/`)
+- `peripheral` — mouse automation (`src/peripheral/`)
+- `safety` — fail-safe (`src/safety/`)
+
+## Rules
+
+- Use imperative mood in the subject: `add`, `fix`, `update` (not `added`, `fixes`)
+- Subject line ≤ 72 characters; no trailing period
+- Breaking changes: append `!` after type/scope or add footer `BREAKING CHANGE: ...`
+- One logical change per commit when possible
+- Do not commit model binaries (`.pt`, `.onnx`, `.mlpackage`) or virtualenvs
+
+## Examples
+
+```
+feat(model): add CoreML export with embedded NMS for ANE
+fix(control): clamp PID integral on saturation boundary
+test(fsm): add bootstrap state transition cases
+chore: add gitignore for model artifacts and runs/
+docs: document macOS accessibility permissions for capture
+```

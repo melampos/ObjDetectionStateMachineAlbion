@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv_coreml/
+venv/
+env/
+
+# Model artifacts (large binaries)
+models/*.pt
+models/*.onnx
+models/*.mlpackage/
+*.pt
+*.onnx
+*.mlpackage/
+
+# Data captures (user-generated)
+data/raw/frame_*.jpg
+data/raw/frame_*.png
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Test artifacts
+tests/test_data_temp/
+
+# Training runs
+runs/
+
+# Ultralytics dataset cache
+*.cache

@@ -1,0 +1,19 @@
+name: albion_advanced_ai_env
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - opencv
+  - pip
+  - pip:
+      - ultralytics
+      - coremltools      # Necesario para convertir y optimizar modelos para Apple Silicon
+      - onnx
+      - onnxruntime-silicon  # Ejecución optimizada en Mac
+      - mss
+      - pyautogui
+      - pynput
+      - albumentations   # Biblioteca robusta para Data Augmentation automatizado
