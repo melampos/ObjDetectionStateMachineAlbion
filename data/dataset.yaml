@@ -1,0 +1,9 @@
+path: data
+train: augmented
+val: raw
+names:
+  0: boya_flotando
+  1: spot_pesca
+  2: boya_hundida
+  3: barra_minijuego
+  4: boya_tension
